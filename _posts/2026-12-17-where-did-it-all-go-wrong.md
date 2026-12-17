@@ -1,6 +1,8 @@
 ---
 title: "Where did it all go wrong?"
 date: 2026-12-17
+layout: post
+categories: thought
 ---
 
 In the documentary “You Can See Everything”, documentary-maker and interviewer Nathan Fielder repeatedly asked the question, “where did it all go wrong?”, to the entrepreneur, fraudster and ex-CEO of Theranos, Elizabeth Holmes and the people around her. The question that flows through the audience’s mind is, was this malicious deception, was this naivety of a futurist and optimist, or a mixture of both? Regardless of the intention behind Theranos, there are facts that Elizabeth Holmes cannot ignore. Yet, her incessant denial, which to the audience seemed absurd, is painted as a fundamental lack of understanding of what was wrong, even though she understood that this was a point of no return. To her and her husband, what comes next can be managed by the stringent portrayal of who she was that led to her past actions. 
