@@ -1,3 +1,4 @@
 ---
-title: Welcome to my blog!
+title: Thoughts and Essays by Orion
 ---
+
